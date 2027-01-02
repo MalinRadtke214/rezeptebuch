@@ -28,8 +28,8 @@ Lasagne mit Gemüse-Hack-Tomatensoße und einer Proteinsoße aus körnigem Frisc
 - 1 kleine Zwiebel
 - 1 Knoblauchzehe
 - 1 Möhre
-- 1 kleine Zucchini oder 100 g Champignons
-- 1 EL Olivenöl
+- 1 kleine Aubergine (alternativ Zucchini oder 100 g Champignons)
+- 2 EL Olivenöl
 - 1 EL Tomatenmark
 - 1 Dose gehackte Tomaten (400 g)
 - 1 TL Oregano
@@ -51,8 +51,8 @@ Lasagne mit Gemüse-Hack-Tomatensoße und einer Proteinsoße aus körnigem Frisc
 ## Zubereitung
 
 1. Ofen auf 200 °C Ober-/Unterhitze (180 °C Umluft) vorheizen.
-2. Zwiebel, Knoblauch, Möhre und Zucchini bzw. Champignons fein würfeln.
-3. Olivenöl in der Pfanne erhitzen, Gemüse darin andünsten. ⏱ 4 min
+2. Zwiebel, Knoblauch und Möhre fein würfeln, die Aubergine in ca. 1 cm kleine Würfel schneiden.
+3. Olivenöl in der Pfanne erhitzen und die Auberginenwürfel darin anbraten, bis sie weich und leicht gebräunt sind. Dann Zwiebel, Knoblauch und Möhre kurz mitdünsten. ⏱ 7 min
 4. Hack dazugeben und krümelig anbraten. ⏱ 5 min
 5. Tomatenmark kurz mitrösten, dann die gehackten Tomaten einrühren. Mit Oregano, Basilikum, Salz und Pfeffer würzen und leise köcheln lassen. Die Soße darf ruhig etwas flüssiger sein, die Platten saugen beim Backen Flüssigkeit auf. ⏱ 10 min
 6. Inzwischen Frischkäse, Milch und Ei glatt pürieren oder kräftig verrühren und mit Salz, Pfeffer und Muskat würzen.
@@ -63,6 +63,7 @@ Lasagne mit Gemüse-Hack-Tomatensoße und einer Proteinsoße aus körnigem Frisc
 ## Notizen
 
 - Proteinsoße liefert grob geschätzt 35 g Eiweiß, also gut 17 g pro Person (ohne Hack, Platten und Käse).
+- Aubergine saugt viel Öl auf: lieber bei mittlerer Hitze länger braten als mehr Öl nachgießen. Mit Zucchini oder Champignons reicht 1 EL Öl und ca. 4 min Anbraten.
 - Eine kleine Form ist wichtig, sonst werden die Schichten zu dünn. In eine 20 × 15 cm-Form passen meist 2 Platten pro Lage – bei Bedarf zurechtbrechen.
 - Komplett vegan: Frischkäse, Milch und Ei durch 200 g Seidentofu, ½ Dose weiße Bohnen und 1 EL Hefeflocken ersetzen (pürieren) und veganen Reibekäse nehmen.
 - Backzeit hängt von den Platten ab: mit einem Messer prüfen, ob sie weich sind; sonst abgedeckt einige Minuten länger backen.
