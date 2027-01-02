@@ -31,7 +31,7 @@ Lasagne mit Gemüse-Hack-Tomatensoße und einer Proteinsoße aus körnigem Frisc
 - 1 kleine Aubergine (alternativ Zucchini oder 100 g Champignons)
 - 2 EL Olivenöl
 - 1 EL Tomatenmark
-- 1 Dose gehackte Tomaten (400 g)
+- 1 Dose gehackte Tomaten (400 g) oder 400 g passierte Tomaten
 - 1 TL Oregano
 - 1 TL Basilikum
 - Salz, Pfeffer
@@ -63,6 +63,8 @@ Lasagne mit Gemüse-Hack-Tomatensoße und einer Proteinsoße aus körnigem Frisc
 ## Notizen
 
 - Proteinsoße liefert grob geschätzt 35 g Eiweiß, also gut 17 g pro Person (ohne Hack, Platten und Käse).
+- Gehackte oder passierte Tomaten: Passierte Tomaten machen die Soße glatter, aber nicht dicker. Wie dick sie wird, hängt vom Einkochen ab. Ganz trocken sollte sie nicht sein, weil die rohen Platten beim Backen Flüssigkeit aufsaugen.
+- Soße zu flüssig? Ohne Deckel 5–10 min länger einkochen oder einen zweiten EL Tomatenmark unterrühren.
 - Aubergine saugt viel Öl auf: lieber bei mittlerer Hitze länger braten als mehr Öl nachgießen. Mit Zucchini oder Champignons reicht 1 EL Öl und ca. 4 min Anbraten.
 - Eine kleine Form ist wichtig, sonst werden die Schichten zu dünn. In eine 20 × 15 cm-Form passen meist 2 Platten pro Lage – bei Bedarf zurechtbrechen.
 - Komplett vegan: Frischkäse, Milch und Ei durch 200 g Seidentofu, ½ Dose weiße Bohnen und 1 EL Hefeflocken ersetzen (pürieren) und veganen Reibekäse nehmen.
